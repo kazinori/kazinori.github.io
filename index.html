@@ -52,8 +52,8 @@
   .card h3{ font-family:"Hiragino Mincho ProN","Yu Mincho",serif; font-size:19px; line-height:1.6; }
   /* price */
   .price-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:30px; }
-  .price-card{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:28px 24px; }
-  .price-card.hot{ border:2px solid var(--accent); }
+  .price-card{ background:#fff; border:none; border-radius:10px; padding:28px 24px; }
+  .price-card.hot{ }
   .price-card:nth-child(1){ background:#f3c98d; }
   .price-card:nth-child(2){ background:#f9dfba; }
   .price-card:nth-child(3){ background:#fdf3e0; }
@@ -74,6 +74,11 @@
   .mini{ width:36px; height:36px; border-radius:50%; object-fit:cover; object-position:top; margin-right:8px; flex:none; border:2px solid #fff; box-shadow:0 1px 5px rgba(60,40,10,.25); }
   .peek{ position:fixed; right:14px; bottom:0; width:96px; height:74px; object-fit:cover; object-position:top; border-radius:18px 18px 0 0; box-shadow:0 -2px 14px rgba(60,40,10,.3); z-index:90; animation:bob 3.2s ease-in-out infinite; }
   @keyframes bob{ 0%,100%{ transform:translateY(6px);} 50%{ transform:translateY(0);} }
+
+  section{ position:relative; }
+  .box-peek{ position:absolute; top:-30px; width:84px; height:60px; object-fit:cover; object-position:top center; border-radius:14px; box-shadow:0 4px 12px rgba(60,40,10,.3); z-index:5; }
+  .box-peek.right{ right:26px; transform:rotate(3deg); }
+  .box-peek.left{ left:26px; transform:rotate(-3deg); }
   .contact-face{ width:84px; height:84px; border-radius:50%; object-fit:cover; object-position:top; border:3px solid #fff; box-shadow:0 3px 12px rgba(60,40,10,.25); }
   footer{ background:rgba(43,32,18,.95); color:#cfc3a8; text-align:center; padding:44px 20px; font-size:13px; }
   footer a{ color:#e8d9b5; }
@@ -104,6 +109,7 @@
 </header>
 
 <section class="band" id="about">
+  <img class="box-peek right" src="mocomoco.jpg" alt="">
   <div class="inner">
     <p class="sec-label">ABOUT</p>
     <h2>はじめに</h2>
@@ -135,6 +141,7 @@
 </section>
 
 <section class="band" id="services">
+  <img class="box-peek left" src="mocomoco.jpg" alt="">
   <div class="inner">
     <p class="sec-label">SERVICES</p>
     <h2>教えること（例）</h2>
@@ -150,6 +157,7 @@
 </section>
 
 <section id="works">
+  <img class="box-peek right" src="mocomoco.jpg" alt="">
   <div class="inner">
     <p class="sec-label">WORKS</p>
     <h2>実績</h2>
@@ -170,6 +178,7 @@
 </section>
 
 <section class="band" id="price">
+  <img class="box-peek left" src="mocomoco.jpg" alt="">
   <div class="inner">
     <p class="sec-label">PRICE</p>
     <h2>進め方と料金</h2>
@@ -205,6 +214,7 @@
 </section>
 
 <section id="making">
+  <img class="box-peek right" src="mocomoco.jpg" alt="">
   <div class="inner">
     <p class="sec-label">MAKING</p>
     <h2>このページの作り方</h2>
