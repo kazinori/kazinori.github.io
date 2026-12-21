@@ -6,26 +6,37 @@
 <title>小規模飲食の経営者が教える「Museに仕事をさせる方法」</title>
 <meta name="description" content="パソコン苦手でも、毎日の作業はここまで楽になる。小さなお店や個人事業の方へ、AI（Muse）の使い方を教えます。">
 <style>
-  :root { --ink:#2b2620; --sub:#6b6257; --line:#e3dccd; --bg:#faf7f1; --card:#ffffff; --accent:#8a5a2b; }
+  :root { --ink:#2b2620; --sub:#6f6455; --line:#cbbfa5; --accent:#8a5a2b; --paper:rgba(253,250,243,.93); }
   * { box-sizing: border-box; }
-  body { margin:0; font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; color:var(--ink); background:var(--bg); line-height:1.9; }
-  .wrap { max-width:760px; margin:0 auto; padding:0 20px 64px; }
-  header { padding:56px 0 8px; text-align:center; }
-  header .kicker { color:var(--accent); font-size:14px; letter-spacing:.12em; margin:0 0 12px; }
-  header h1 { font-size:30px; line-height:1.5; margin:0 0 14px; }
+  body { margin:0; font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; color:var(--ink); line-height:2.0;
+         background:#e9e0cd url('bg.jpg') center top / cover fixed no-repeat; }
+  .wrap { max-width:720px; margin:0 auto; padding:0 20px 72px; }
+  header { padding:72px 0 10px; text-align:center; }
+  header .kicker { color:var(--accent); font-size:13px; letter-spacing:.22em; margin:0 0 18px; font-weight:bold; }
+  header h1 { font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; font-size:32px; line-height:1.6; margin:0 0 16px; font-weight:600; }
   header .lead { color:var(--sub); font-size:17px; margin:0; }
-  section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:28px 30px; margin-top:24px; }
-  h2 { font-size:20px; margin:0 0 14px; padding-bottom:8px; border-bottom:2px solid var(--line); }
+  header::after { content:""; display:block; width:56px; height:2px; background:var(--accent); margin:30px auto 0; }
+  section { background:var(--paper); border-top:3px double var(--line); padding:34px 38px; margin-top:30px; box-shadow:0 2px 14px rgba(60,45,20,.10); }
+  h2 { font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; font-size:21px; margin:0 0 16px; font-weight:600; letter-spacing:.04em; }
   ul { margin:8px 0; padding-left:1.3em; }
-  li { margin:4px 0; }
-  p { margin:10px 0; }
+  li { margin:5px 0; }
+  p { margin:12px 0; }
+  .dropcap::first-letter { font-family:"Hiragino Mincho ProN","Yu Mincho",serif; font-size:2.6em; line-height:1; padding-right:.08em; color:var(--accent); }
   .price { font-size:19px; font-weight:bold; }
   .note { color:var(--sub); font-size:14px; }
+
+  .chat { margin:18px 0 6px; }
+  .msg { display:flex; margin:12px 0; }
+  .msg .bubble { max-width:78%; padding:10px 16px; border-radius:16px; line-height:1.8; }
+  .msg .who { font-size:12px; color:var(--sub); margin-bottom:2px; }
+  .msg.me { justify-content:flex-end; text-align:right; }
+  .msg.me .bubble { background:#8a5a2b; color:#fff; border-bottom-right-radius:4px; text-align:left; }
+  .msg.ai .bubble { background:#fff; border:1px solid var(--line); border-bottom-left-radius:4px; }
   .cta { text-align:center; }
-  .mail-btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:bold; padding:14px 28px; border-radius:999px; margin-top:10px; }
+  .mail-btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:bold; padding:15px 32px; border-radius:999px; margin-top:12px; letter-spacing:.05em; }
   a { color:var(--accent); }
-  footer { text-align:center; color:var(--sub); font-size:13px; margin-top:36px; }
-  @media (max-width:560px){ header h1{font-size:24px;} section{padding:22px 20px;} }
+  footer { text-align:center; color:var(--sub); font-size:13px; margin-top:40px; }
+  @media (max-width:560px){ header{padding-top:52px;} header h1{font-size:25px;} section{padding:26px 22px;} body{background-attachment:scroll;} }
 </style>
 </head>
 <body>
@@ -39,7 +50,7 @@
 
 <section>
   <h2>はじめに</h2>
-  <p>湯島で小さな飲食店（メイドカフェ）を経営している、かすやかずのりと言うものです。</p>
+  <p class="dropcap">湯島で小さな飲食店（メイドカフェ）を経営している、かすやかずのりと言うものです。</p>
   <p>私はシステムの専門家ではありません。プログラミングもできません。でも今、私の店の「毎日パソコンでやる面倒な作業」のほとんどを、AI（Muse）に任せています。</p>
   <ul>
     <li>シフト調整（スタッフの希望を集めて、シフトを決める）</li>
@@ -112,6 +123,21 @@
   <p>私が教えるやり方であれば、ほとんどの場合、Googleの無料の仕組みの中で完結します（やりたいことが大きくなる場合は、レンタルサーバー等が必要になることもあります）。</p>
   <p>Museは無料アカウントで始められます。有料プランは必須ではありません。ただし、すでにMuseをヘビーに使っている方は、利用上限などの関係で、有料プランに切り替えていただくこともあります。</p>
   <p class="note">またパソコン上で動作する様々なソフトをAIで自動的に制御するお手伝いも可能です。デザインソフト・会計ソフト・ブラウザなど。こちらは別途お見積りとさせてください。</p>
+</section>
+
+
+<section>
+  <h2>このページの作り方</h2>
+  <p>実は、このホームページ自体が、店主とAI秘書「もこもこ」の、こんな会話で作られました。専門用語はなし。思いついたことを話しかけるだけです。</p>
+  <div class="chat">
+    <div class="msg me"><div><div class="who">店主</div><div class="bubble">ホームページ、作れる？</div></div></div>
+    <div class="msg ai"><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">作れるよ。文章はノートの記事を土台にしようか</div></div></div>
+    <div class="msg me"><div><div class="who">店主</div><div class="bubble">デザイン、もうちょっと良くしたいな</div></div></div>
+    <div class="msg ai"><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">雰囲気を一言くれたら、その通りに直せるよ。北欧風とか雑誌風とか</div></div></div>
+    <div class="msg me"><div><div class="who">店主</div><div class="bubble">じゃあ、店で使ってる紙の背景画像を地に引いて、北欧風と雑誌風で組んで</div></div></div>
+    <div class="msg ai"><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">了解。その場で直して、公開までやっちゃうね</div></div></div>
+  </div>
+  <p>こんなふうに、話しながら物事が進んでいくのが、AIに仕事をさせるということです。むずかしい操作を覚える必要はありません。</p>
 </section>
 
 <section class="cta">
