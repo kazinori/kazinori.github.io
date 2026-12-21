@@ -54,6 +54,9 @@
   .price-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:30px; }
   .price-card{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:28px 24px; }
   .price-card.hot{ border:2px solid var(--accent); }
+  .price-card:nth-child(1){ background:#f3c98d; }
+  .price-card:nth-child(2){ background:#f9dfba; }
+  .price-card:nth-child(3){ background:#fdf3e0; }
   .price-card .name{ font-weight:bold; font-size:16px; }
   .price-card .amount{ font-size:26px; font-weight:bold; color:var(--accent-dark); margin:8px 0; }
   .price-card .amount small{ font-size:14px; color:var(--sub); }
@@ -147,8 +150,8 @@
     <h2>実績</h2>
     <p>私の店「本とメイドの店 気絶」で、実際にAIで回している作業を記事にしました。この記事が、今回の商売を始めるきっかけになりました。</p>
     <div class="grid2">
-      <a class="card" href="https://note.com/kazinori/n/n954d3eef324c"><span class="tag">note</span><h3>小規模飲食店をやっているおれがAIでほぼ自動化させたコト</h3><p>気絶で実際にAIに任せている作業の記録です。</p></a>
-      <a class="card" href="https://note.com/kazinori1974/n/n0edcbb463b40"><span class="tag">note・詳しいご案内</span><h3>小規模飲食の経営者が教える「Museに仕事をさせる方法」</h3><p>このレッスンの詳しいご案内記事です。</p></a>
+      <a class="card" style="grid-column:1/-1" href="https://note.com/kazinori/n/n954d3eef324c"><span class="tag">note</span><h3>小規模飲食店をやっているおれがAIでほぼ自動化させたコト</h3><p>気絶で実際にAIに任せている作業の記録です。</p></a>
+      
     </div>
   </div>
 </section>
@@ -183,7 +186,7 @@
       </div>
     </div>
     <h3 style="margin-top:40px;">事前に用意してもらうもの（最低限）</h3>
-    <ul>
+    <ul class="accent-list">
       <li>スマートフォン（タブレットでも可）</li>
       <li>パソコン（WindowsでもMacでも可）</li>
       <li>Museのアカウント</li>
@@ -202,12 +205,11 @@
     <h2>このページの作り方</h2>
     <p>実は、このホームページ自体が、店主とAI秘書「もこもこ」の、こんな会話で作られました。専門用語はなし。思いついたことを話しかけるだけです。</p>
     <div class="chat">
-      <div class="msg me"><div><div class="who">店主</div><div class="bubble">ホームページ、作れる？</div></div></div>
-      <div class="msg ai"><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">作れるよ。文章はノートの記事を土台にしようか</div></div></div>
-      <div class="msg me"><div><div class="who">店主</div><div class="bubble">デザイン、もうちょっと良くしたいな</div></div></div>
-      <div class="msg ai"><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">雰囲気を一言くれたら、その通りに直せるよ。北欧風とか雑誌風とか</div></div></div>
-      <div class="msg me"><div><div class="who">店主</div><div class="bubble">じゃあ、店で使ってる紙の背景画像を地に引いて、北欧風と雑誌風で組んで</div></div></div>
-      <div class="msg ai"><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">了解。その場で直して、公開までやっちゃうね</div></div></div>
+      <div class="msg me"><div><div class="who">店主</div><div class="bubble">もこもこ。ホームページ作るお手伝いしてくれる？</div></div></div>
+      <div class="msg ai"><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">作れるよ。文章はノートに載せた記事を土台にしようか</div></div></div>
+      <div class="msg me"><div><div class="who">店主</div><div class="bubble">デザインは、北欧風かつ雑誌風にまとめてほしいんだけど、分かってもらえるかな？</div></div></div>
+      <div class="msg ai"><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">全然分かるよ。じゃあ今から作って公開するね</div></div></div>
+      <div class="msg ai"><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">その後で何か調整したいことがあったら言ってね</div></div></div>
     </div>
     <p>こんなふうに、話しながら物事が進んでいくのが、AIに仕事をさせるということです。むずかしい操作を覚える必要はありません。</p>
   </div>
