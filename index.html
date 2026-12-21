@@ -70,6 +70,11 @@
   .msg.ai .bubble{ background:#fff; border:1px solid var(--line); border-bottom-left-radius:4px; }
   .accent-list li{ color:var(--accent-dark); font-weight:bold; }
   .note{ color:var(--sub); font-size:14px; }
+
+  .mini{ width:36px; height:36px; border-radius:50%; object-fit:cover; object-position:top; margin-right:8px; flex:none; border:2px solid #fff; box-shadow:0 1px 5px rgba(60,40,10,.25); }
+  .peek{ position:fixed; right:14px; bottom:0; width:96px; height:74px; object-fit:cover; object-position:top; border-radius:18px 18px 0 0; box-shadow:0 -2px 14px rgba(60,40,10,.3); z-index:90; animation:bob 3.2s ease-in-out infinite; }
+  @keyframes bob{ 0%,100%{ transform:translateY(6px);} 50%{ transform:translateY(0);} }
+  .contact-face{ width:84px; height:84px; border-radius:50%; object-fit:cover; object-position:top; border:3px solid #fff; box-shadow:0 3px 12px rgba(60,40,10,.25); }
   footer{ background:rgba(43,32,18,.95); color:#cfc3a8; text-align:center; padding:44px 20px; font-size:13px; }
   footer a{ color:#e8d9b5; }
   @media(max-width:760px){ .grid4{ grid-template-columns:1fr 1fr; } .grid2,.price-grid{ grid-template-columns:1fr; } .hero h1{ font-size:31px; } section{ padding:60px 18px; } body{ background-attachment:scroll; } }
@@ -206,10 +211,10 @@
     <p>実は、このホームページ自体が、店主とAI秘書「もこもこ」の、こんな会話で作られました。専門用語はなし。思いついたことを話しかけるだけです。</p>
     <div class="chat">
       <div class="msg me"><div><div class="who">店主</div><div class="bubble">もこもこ。ホームページ作るお手伝いしてくれる？</div></div></div>
-      <div class="msg ai"><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">作れるよ。文章はノートに載せた記事を土台にしようか</div></div></div>
+      <div class="msg ai"><img class="mini" src="mocomoco.jpg" alt=""><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">作れるよ。文章はノートに載せた記事を土台にしようか</div></div></div>
       <div class="msg me"><div><div class="who">店主</div><div class="bubble">デザインは、北欧風かつ雑誌風にまとめてほしいんだけど、分かってもらえるかな？</div></div></div>
-      <div class="msg ai"><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">全然分かるよ。じゃあ今から作って公開するね</div></div></div>
-      <div class="msg ai"><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">その後で何か調整したいことがあったら言ってね</div></div></div>
+      <div class="msg ai"><img class="mini" src="mocomoco.jpg" alt=""><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">全然分かるよ。じゃあ今から作って公開するね</div></div></div>
+      <div class="msg ai"><img class="mini" src="mocomoco.jpg" alt=""><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">その後で何か調整したいことがあったら言ってね</div></div></div>
     </div>
     <p>こんなふうに、話しながら物事が進んでいくのが、AIに仕事をさせるということです。むずかしい操作を覚える必要はありません。</p>
   </div>
@@ -219,6 +224,7 @@
   <div class="inner center">
     <p class="sec-label">CONTACT</p>
     <h2>申し込み・問い合わせ</h2>
+    <img class="contact-face" src="mocomoco.jpg" alt="AI秘書もこもこ">
     <p>まずはメールでお気軽にどうぞ。件名は「AIレッスン相談」でお願いします。</p>
     <p><a class="btn" href="mailto:secretary-mocomoco@muse.ai?subject=AI%E3%83%AC%E3%83%83%E3%82%B9%E3%83%B3%E7%9B%B8%E8%AB%87">メールで相談する</a></p>
     <p class="note">受付はAI秘書「もこもこ」が行い、内容を店主に取り次ぎます。</p>
@@ -235,5 +241,6 @@
   btn.addEventListener('click', function(){ sb.classList.toggle('open'); btn.textContent = sb.classList.contains('open') ? '✕' : '☰'; });
   sb.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ sb.classList.remove('open'); btn.textContent = '☰'; }); });
 </script>
+<img class="peek" src="mocomoco.jpg" alt="">
 </body>
 </html>
