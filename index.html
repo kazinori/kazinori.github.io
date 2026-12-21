@@ -21,6 +21,9 @@
   .hero{ min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:80px 20px; background:rgba(250,243,225,.55); }
   .hero .kicker{ color:var(--accent-dark); letter-spacing:.22em; font-size:14px; font-weight:bold; margin:0 0 20px; }
   .hero h1{ font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif; font-size:44px; line-height:1.55; margin:0 0 20px; font-weight:600; }
+  .hero{ padding-bottom:0; }
+  .hero-peek{ width:min(520px,92vw); height:290px; overflow:hidden; margin:34px auto 0; }
+  .hero-peek img{ width:100%; height:520px; object-fit:cover; object-position:top center; display:block; }
   .hero .face{ width:230px; height:230px; object-fit:cover; border-radius:28px; box-shadow:0 10px 30px rgba(60,40,10,.35); margin:0 0 26px; border:4px solid rgba(255,255,255,.7); }
   .hero .lead{ font-size:19px; color:#4c4436; margin:0 0 34px; }
   .btn{ display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:bold; padding:15px 36px; border-radius:8px; letter-spacing:.05em; box-shadow:0 3px 10px rgba(90,55,5,.3); }
@@ -80,6 +83,8 @@
   .box-peek.right{ right:26px; transform:rotate(3deg); }
   .box-peek.left{ left:26px; transform:rotate(-3deg); }
   .contact-face{ width:84px; height:84px; border-radius:50%; object-fit:cover; object-position:top; border:3px solid #fff; box-shadow:0 3px 12px rgba(60,40,10,.25); }
+  footer{ position:relative; }
+  .foot-peek{ position:absolute; top:-44px; right:26px; width:96px; height:58px; object-fit:cover; object-position:top center; border-radius:14px 14px 0 0; box-shadow:0 -3px 10px rgba(60,40,10,.25); }
   footer{ background:rgba(43,32,18,.95); color:#cfc3a8; text-align:center; padding:44px 20px; font-size:13px; }
   footer a{ color:#e8d9b5; }
   @media(max-width:760px){ .grid4{ grid-template-columns:1fr 1fr; } .grid2,.price-grid{ grid-template-columns:1fr; } .hero h1{ font-size:31px; } section{ padding:60px 18px; } body{ background-attachment:scroll; } }
@@ -102,10 +107,10 @@
 
 <header class="hero" id="top">
   <p class="kicker">小さなお店・個人事業のためのAIレッスン</p>
-  <img class="face" src="mocomoco.jpg" alt="AI秘書もこもこ">
   <h1>小規模飲食の経営者が教える<br>「Museに仕事をさせる方法」</h1>
   <p class="lead">パソコン苦手でも、毎日の作業はここまで楽になる！</p>
   <a class="btn" href="#contact">まず1回、相談してみる</a>
+  <div class="hero-peek"><img src="mocomoco.jpg" alt="AI秘書もこもこ"></div>
 </header>
 
 <section class="band" id="about">
@@ -220,10 +225,10 @@
     <h2>このページの作り方</h2>
     <p>実は、このホームページ自体が、店主とAI秘書「もこもこ」の、こんな会話で作られました。専門用語はなし。思いついたことを話しかけるだけです。</p>
     <div class="chat">
-      <div class="msg me"><div><div class="who">店主</div><div class="bubble">もこもこ。ホームページ作るお手伝いしてくれる？</div></div></div>
+      <div class="msg me"><div><div class="who">かすや</div><div class="bubble">もこもこ。ホームページ作るお手伝いしてくれる？</div></div><img class="mini" src="kasuya.jpg" alt="" style="margin:0 0 0 8px;"></div>
       <div class="msg ai"><img class="mini" src="mocomoco.jpg" alt=""><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">作れるよ。文章はノートに載せた記事を土台にしようか</div></div></div>
-      <div class="msg me"><div><div class="who">店主</div><div class="bubble">デザインは、北欧風かつ雑誌風にまとめてほしいんだけど、分かってもらえるかな？</div></div></div>
-      <div class="msg ai"><img class="mini" src="mocomoco.jpg" alt=""><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">全然分かるよ。じゃあ今から作って公開するね</div></div></div>
+      <div class="msg me"><div><div class="who">かすや</div><div class="bubble">デザインは、北欧風かつ雑誌風にまとめてほしいんだけど、分かってもらえるかな？</div></div><img class="mini" src="kasuya.jpg" alt="" style="margin:0 0 0 8px;"></div>
+      <div class="msg ai"><img class="mini" src="mocomoco.jpg" alt=""><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">全然分かるよ。じゃあ今から作って公開するね</div></div>
       <div class="msg ai"><img class="mini" src="mocomoco.jpg" alt=""><div><div class="who">もこもこ（AI秘書）</div><div class="bubble">その後で何か調整したいことがあったら言ってね</div></div></div>
     </div>
     <p>こんなふうに、話しながら物事が進んでいくのが、AIに仕事をさせるということです。むずかしい操作を覚える必要はありません。</p>
@@ -242,6 +247,7 @@
 </section>
 
 <footer>
+  <img class="foot-peek" src="mocomoco.jpg" alt="">
   <p>小規模飲食の経営者が教える「Museに仕事をさせる方法」</p>
 </footer>
 
